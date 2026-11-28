@@ -22,6 +22,8 @@ coverage
 .vercel
 
 # Build Outputs
+.astro/
+*.timestamp-*.mjs
 .next/
 out/
 build

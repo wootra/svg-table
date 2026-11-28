@@ -19,5 +19,12 @@ export default defineConfig({
 		}),
 		sitemap(),
 	],
-	site: 'https://svg-table.com', // `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`, // 'https://svg-table.vercel.com',
+	site: 'https://svg-table.sh-jun.com',
+	vite: {
+		optimizeDeps: {
+			// `react-code-blocks` ships ESM that imports the CommonJS `lowlight` package.
+			// Pre-bundling both keeps the CJS default-export interop working in dev.
+			include: ['react-code-blocks', 'react-code-blocks > react-syntax-highlighter'],
+		},
+	},
 });

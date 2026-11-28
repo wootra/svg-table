@@ -16,7 +16,7 @@ export const HorizontalResponsive = () => {
 	}, []);
 	const ref = useRef<HTMLDivElement>(null);
 	return (
-		<div className='demo-container' ref={ref} onResize={onResize}>
+		<div className='demo-container' ref={ref}>
 			<EmbeddedTableAsProps width={width} />
 		</div>
 	);

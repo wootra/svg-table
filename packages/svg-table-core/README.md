@@ -24,7 +24,7 @@ to use this library, Please install one of these libraries up to your framework
 
 ## Usage
 
-Please visit [Homepage](https://svg-table.com/) for more information as well as demo
+Please visit [Homepage](https://svg-table.sh-jun.com) for more information as well as demo
 
 ## Support
 

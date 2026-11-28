@@ -26,7 +26,7 @@ this library support below use cases. Please check out the [demo](https://github
 
 ## Usage
 
-Please visit [Homepage](https://svg-table.com/) for more information as well as demo
+Please visit [Homepage](https://svg-table.sh-jun.com) for more information as well as demo
 
 ## Support
 

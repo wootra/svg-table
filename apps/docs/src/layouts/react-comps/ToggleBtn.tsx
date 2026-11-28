@@ -1,5 +1,3 @@
-import React from 'react';
-
 const ToggleBtn = () => {
 	const onToggle = () => {
 		const toggle = document.querySelector('.side-nav-toggle');

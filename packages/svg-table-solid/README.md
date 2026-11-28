@@ -26,7 +26,7 @@ peer dependency svg-table-core is included from 3.1.1 version
 
 ## Usage
 
-Please visit [Homepage](https://svg-table.com/) for more information as well as demo
+Please visit [Homepage](https://svg-table.sh-jun.com) for more information as well as demo
 
 ## Support
 

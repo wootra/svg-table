@@ -5,7 +5,7 @@ const textLeftTop = {
 	dominantBaseline: 'hanging',
 	x: 0,
 	y: 0,
-};
+} as const;
 
 const tableProps: Omit<TableProps, 'width'> = {
 	columnWidths: [100, 300, 200],

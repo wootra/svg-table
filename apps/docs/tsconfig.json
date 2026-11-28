@@ -29,5 +29,5 @@
 			"@/*": ["src/*"]
 		}
 	},
-	"exclude": ["**/solid.*", "**/solid/*.*", "**/*-solid/*.*"]
+	"exclude": ["dist", "**/solid.*", "**/solid/*.*", "**/*-solid/*.*"]
 }
