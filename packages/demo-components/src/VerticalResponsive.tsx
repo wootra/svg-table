@@ -21,7 +21,6 @@ export const VerticalResponsive = () => {
 		<div
 			className='demo-container'
 			ref={ref}
-			onResize={onResize}
 			style={{
 				height: 'calc(100vh - 300px)',
 			}}

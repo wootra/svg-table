@@ -4,7 +4,7 @@
 
 ![Logo](https://raw.githubusercontent.com/wootra/svg-table/main/packages/svg-table/logo.svg)
 
-! ⚠️ This library is separated 3 libraries (maybe more in the future) to support multiple frameworks. (i.e. `@shjeon0730/svg-table-react`, `@shjeon0730/svg-table-rsolid`, and `@shjeon0730/svg-table-vanilla`). Check out [Homepage](https://svg-table.com) for more information. ⚠️
+! ⚠️ This library is separated 3 libraries (maybe more in the future) to support multiple frameworks. (i.e. `@shjeon0730/svg-table-react`, `@shjeon0730/svg-table-rsolid`, and `@shjeon0730/svg-table-vanilla`). Check out [Homepage](https://svg-table.sh-jun.com) for more information. ⚠️
 
 ## For the higher versions:
 
@@ -61,7 +61,7 @@ But I recomment you to remove `@shjeon0730/svg-table` and replace it to `@shjeon
 
 ## Usage
 
-Please visit [Homepage](https://svg-table.com/) for more information as well as demo
+Please visit [Homepage](https://svg-table.sh-jun.com) for more information as well as demo
 
 ## Support
 

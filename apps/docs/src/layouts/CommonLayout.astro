@@ -1,5 +1,5 @@
 ---
-import { ViewTransitions } from 'astro:transitions';
+import { ClientRouter } from 'astro:transitions';
 import TopNav from './(comps)/TopNav.astro';
 import SideNav from './(comps)/SideNav.astro';
 import { SEO } from "astro-seo";
@@ -49,7 +49,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 		<meta charset='UTF-8' />
 		<!-- <link rel="canonical" href={canonicalURL} /> -->
 		<meta name="generator" content={Astro.generator} />
-		<ViewTransitions />
+		<ClientRouter />
 	</head>
 	<body>
 		<TopNav >
